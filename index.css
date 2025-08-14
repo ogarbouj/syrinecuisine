@@ -1,0 +1,167 @@
+.box {
+      background-color: #FE94B4;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+.h1{
+    color:aliceblue;
+}
+
+.b a {
+    color:aliceblue;
+    font-weight: bold;
+      
+}
+body{
+    display: flex;
+    flex-direction: column;
+
+}
+.mm{
+    display: flex;
+   align-items: center;
+justify-content: center; 
+}
+
+.m{
+background-image: url(image.jpg.jpg);
+background-size: cover;
+
+width: 1499px;
+height: 550px;
+display:flex;
+align-items: center;
+justify-content: center;
+}
+.t{
+    color:white;
+    background-color: transparent;
+    border:5px solid #FF9CB6;
+    cursor: pointer;
+    padding: 15px;
+}
+.t:hover{
+    color: #FF9CB6;
+    background-color: white;
+    border: none;
+
+} 
+.w{
+    color: white;
+    display:flex;
+    align-items: center;
+    justify-content: center
+}   
+
+body{
+    background-color:#FFD0E6;
+
+   
+
+
+
+}
+footer {
+  background-color:#FA739D; 
+  color: white;              
+  padding: 20px;
+  text-align: center;
+}
+
+
+ .logo1{
+     width: 50px;
+ }  
+ .logo2{
+     width: 50px;
+ }  
+.logo3{ width: 50px;}
+   
+.box10{
+    display: flex;
+}
+.box20{
+    display: flex;
+}
+.di{
+  text-align: center;
+  width: 300px;
+  background-color: whitesmoke;
+  width: 300px;
+  height: 150px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 10px;
+  padding: 4px 15px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-bottom: 6px solid  #EA5863;
+  cursor: pointer;
+
+}
+.di:hover{
+   background-color:  #EA5863;
+
+}
+.do{
+  text-align: center;
+  width: 300px;
+  background-color: whitesmoke;
+  width: 300px;
+  height: 150px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 10px;
+  padding: 4px 15px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-bottom: 6px solid #FFBF66;
+  cursor: pointer;
+
+}
+.do:hover{
+   background-color: #FFBF66;    
+      
+}
+.da{
+  text-align: center;
+  width: 300px;
+  background-color: whitesmoke;
+  width: 300px;
+  height: 150px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 10px;
+  padding: 4px 15px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-bottom: 6px solid #FCFE19;
+  cursor: pointer;
+
+}
+.da:hover{
+   background-color: #FCFE19;
+      
+}
+.dou{
+  text-align: center;
+  width: 300px;
+  background-color: whitesmoke;
+  width: 300px;
+  height: 150px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 10px;
+  padding: 4px 15px;
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-bottom: 6px solid #00C092;
+  cursor: pointer;
+
+}
+.dou:hover{
+   background-color: #00C092;#FCFE19
+      
+}
